@@ -1,0 +1,8 @@
+Package: com.ganbi.ringbar
+Name: RingBar
+Version: 1.2.3
+Architecture: iphoneos-arm64e
+Description: Circular status bar widgets: time, date, weather, battery and connectivity.
+Maintainer: Ganbi
+Author: Ganbi
+Section: Tweaks

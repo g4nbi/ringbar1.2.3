@@ -1,0 +1,4 @@
+#!/bin/sh
+rm -f "$HOME"/Documents/ringbar-*.lock /var/mobile/Documents/ringbar-*.lock 2>/dev/null
+find /var/mobile -maxdepth 4 -name 'ringbar-*.lock' -exec rm -f {} + 2>/dev/null
+exit 0
